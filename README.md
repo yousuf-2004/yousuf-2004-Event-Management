@@ -6,7 +6,7 @@ Backend for an event and ticket booking platform. Organizers publish events; use
 
 **Live URL:** [https://event-hive-three-xi.vercel.app/](https://event-hive-three-xi.vercel.app/)
 
-**Interview video:** Not provided yet
+**Interview video:** [Video](https://drive.google.com/drive/folders/1gPPC9L0qMcyA3MVDR3bvuh_I1gABdYnU?usp=drive_link)
 
 ## Tech stack
 
